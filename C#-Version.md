@@ -9,8 +9,7 @@
 
 ## C# 7 Features
 - Value Tuple
-- var 
-  - `out var i`
-  - `o is int i`
 - Local Function
-- `1_000_000`
+- Out Var `out var i`
+- Pattern Matching `o is int i`
+- Literal `1_000_000`
