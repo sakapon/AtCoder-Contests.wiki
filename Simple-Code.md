@@ -1,0 +1,1 @@
+- [ABC 136 B - Uneven Numbers](https://atcoder.jp/contests/abc136/submissions/6701431)
