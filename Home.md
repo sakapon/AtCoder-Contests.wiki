@@ -1,4 +1,4 @@
-Welcome to the AtCoder-Contests wiki!
+[AtCoder](https://atcoder.jp/)
 
 ## 注意
 - C# 6
