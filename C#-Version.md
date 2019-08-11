@@ -1,11 +1,11 @@
 ## C# 6 Features
-- Property Initializer
-- Expression-bodied Member
-- ?. Operator
-- `$"{x} {y}"`
 - using static
+- `$"{x} {y}"`
+- ?. Operator
+- Expression-bodied Member
+- Property Initializer
 - Index Initializer
-- Collection Initializer
+- Collection Initializer by Extension
 
 ## C# 7 Features
 - Value Tuple
