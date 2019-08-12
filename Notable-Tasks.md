@@ -4,3 +4,7 @@
   - Vector
 - [ABC 135 D - Digits Parade](https://atcoder.jp/contests/abc135/tasks/abc135_d)
   - Matrix
+- [ABC 133 C - Remainder Minimization 2019](https://atcoder.jp/contests/abc133/tasks/abc133_c)
+  - Combination
+- [ABC 133 B - Good Distance](https://atcoder.jp/contests/abc133/tasks/abc133_b)
+  - Combination
