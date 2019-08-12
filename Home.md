@@ -5,6 +5,7 @@
 - タブ
 - 名前空間
 - クラス名
+- プロジェクトのプロパティ
 
 ## 参照
 - [C# 演算子 (C# リファレンス)](https://docs.microsoft.com/ja-jp/dotnet/csharp/language-reference/operators/)
