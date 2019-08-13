@@ -7,4 +7,5 @@
 - Combination
 - Binary Search
 - Vector, Matrix
+- Sorted List
 - Sorted Queue
