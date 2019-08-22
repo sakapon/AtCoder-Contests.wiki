@@ -14,5 +14,7 @@
   - Combination
 - [ABC 133 B - Good Distance](https://atcoder.jp/contests/abc133/tasks/abc133_b)
   - Combination
+- [ABC 132 F - Small Products](https://atcoder.jp/contests/abc132/tasks/abc132_f)
+  - Simple DP
 - [ABC 132 D - Blue and Red Balls](https://atcoder.jp/contests/abc132/tasks/abc132_d)
   - nCr mod
