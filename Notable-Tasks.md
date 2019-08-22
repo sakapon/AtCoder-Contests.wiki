@@ -1,5 +1,7 @@
 - [ABC 138 E - Strings of Impurity](https://atcoder.jp/contests/abc138/tasks/abc138_e)
   - Dictionary, Binary Search
+- [ABC 138 D - Ki](https://atcoder.jp/contests/abc138/tasks/abc138_d)
+  - Undirected Graph
 - [ABC 137 F - Polynomial Construction](https://atcoder.jp/contests/abc137/tasks/abc137_f)
   - Prime Number
 - [ABC 137 E - Coins Respawn](https://atcoder.jp/contests/abc137/tasks/abc137_e)
