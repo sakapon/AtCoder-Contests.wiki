@@ -20,3 +20,5 @@
   - Simple DP
 - [ABC 132 D - Blue and Red Balls](https://atcoder.jp/contests/abc132/tasks/abc132_d)
   - nCr mod
+- [MSOL C - Best-of-(2n-1)](https://atcoder.jp/contests/m-solutions2019/tasks/m_solutions2019_c)
+  - Rational Numbers
