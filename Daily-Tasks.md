@@ -1,3 +1,4 @@
+- 08.30 https://atcoder.jp/contests/arc003/tasks/arc003_2
 - 08.29 https://atcoder.jp/contests/arc054/tasks/arc054_b
 - 08.28 https://atcoder.jp/contests/tenka1-2012-final/tasks/tenka1_2012_final_d
 - 08.27 https://atcoder.jp/contests/abc006/tasks/abc006_4
