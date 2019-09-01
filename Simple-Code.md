@@ -3,5 +3,5 @@
 - [ABC 136 B - Uneven Numbers](https://atcoder.jp/contests/abc136/submissions/6701431)
 - [ABC 135 B - 0 or 1 Swap](https://atcoder.jp/contests/abc135/submissions/6739599)
 - [ABC 135 A - Harmony](https://atcoder.jp/contests/abc135/submissions/6678718)
-- [ARC 001 B - リモコン](https://atcoder.jp/contests/arc001/tasks/arc001_2)
-- [ARC 001 A - センター採点](https://atcoder.jp/contests/arc001/tasks/arc001_1)
+- [ARC 001 B - リモコン](https://atcoder.jp/contests/arc001/submissions/7215632)
+- [ARC 001 A - センター採点](https://atcoder.jp/contests/arc001/submissions/7215580)
