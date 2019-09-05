@@ -1,0 +1,4 @@
+- [ABC 006 D - トランプ挿入ソート](https://atcoder.jp/contests/abc006/tasks/abc006_4)
+  - LIS
+- [ABC 006 C - スフィンクスのなぞなぞ](https://atcoder.jp/contests/abc006/tasks/abc006_3)
+  - 鶴亀算
