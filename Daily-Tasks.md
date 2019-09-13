@@ -7,12 +7,12 @@
 - 08.30 https://atcoder.jp/contests/arc003/tasks/arc003_2
 - 08.29 https://atcoder.jp/contests/arc054/tasks/arc054_b
 - 08.28 https://atcoder.jp/contests/tenka1-2012-final/tasks/tenka1_2012_final_d
-- 08.27 https://atcoder.jp/contests/abc006/tasks/abc006_4
-- 08.26 https://atcoder.jp/contests/arc005/tasks/arc005_3
-- 08.25 https://atcoder.jp/contests/abc060/tasks/arc073_a
-- 08.24 https://atcoder.jp/contests/abc062/tasks/arc074_a
+- 08.27 ✓ https://atcoder.jp/contests/abc006/tasks/abc006_4
+- 08.26 ✓ https://atcoder.jp/contests/arc005/tasks/arc005_3
+- 08.25 ✓ https://atcoder.jp/contests/abc060/tasks/arc073_a
+- 08.24 ✓ https://atcoder.jp/contests/abc062/tasks/arc074_a
 - 08.23 https://atcoder.jp/contests/arc006/tasks/arc006_4
-- 08.22 https://atcoder.jp/contests/arc001/tasks/arc001_2
-- 08.21 https://atcoder.jp/contests/abc112/tasks/abc112_c
-- 08.20 https://atcoder.jp/contests/abc026/tasks/abc026_c
-- 08.19 https://atcoder.jp/contests/abc113/tasks/abc113_c
+- 08.22 ✓ https://atcoder.jp/contests/arc001/tasks/arc001_2
+- 08.21 ✓ https://atcoder.jp/contests/abc112/tasks/abc112_c
+- 08.20 ✓ https://atcoder.jp/contests/abc026/tasks/abc026_c
+- 08.19 ✓ https://atcoder.jp/contests/abc113/tasks/abc113_c
