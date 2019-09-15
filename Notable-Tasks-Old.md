@@ -4,3 +4,5 @@
   - LIS
 - [ABC 006 C - スフィンクスのなぞなぞ](https://atcoder.jp/contests/abc006/tasks/abc006_3)
   - 鶴亀算
+- [ARC 005 C - 器物損壊！高橋君](https://atcoder.jp/contests/arc005/tasks/arc005_3)
+- [ARC 003 C - 暗闇帰り道](https://atcoder.jp/contests/arc003/tasks/arc003_3)
