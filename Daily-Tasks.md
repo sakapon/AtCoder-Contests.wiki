@@ -1,9 +1,9 @@
 - 09.11 ✓ https://atcoder.jp/contests/abc111/tasks/arc103_a
-- 09.09 https://atcoder.jp/contests/yahoo-procon2017-qual/tasks/yahoo_procon2017_qual_c
+- 09.09 △ https://atcoder.jp/contests/yahoo-procon2017-qual/tasks/yahoo_procon2017_qual_c
 - 09.09 ✓ https://atcoder.jp/contests/code-festival-2015-relay/tasks/cf_2015_relay_c
 - 09.08 https://atcoder.jp/contests/dwango2015-prelims/tasks/dwango2015_prelims_3
 - 09.04 https://atcoder.jp/contests/abc016/tasks/abc016_3
-- 09.03 https://atcoder.jp/contests/arc016/tasks/arc016_3
+- 09.03 △ https://atcoder.jp/contests/arc016/tasks/arc016_3
 - 08.30 ✓ https://atcoder.jp/contests/arc003/tasks/arc003_2
 - 08.29 ✓ https://atcoder.jp/contests/arc054/tasks/arc054_b
 - 08.28 https://atcoder.jp/contests/tenka1-2012-final/tasks/tenka1_2012_final_d
