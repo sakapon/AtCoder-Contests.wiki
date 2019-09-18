@@ -1,2 +1,3 @@
+- [C - 検索](https://atcoder.jp/contests/yahoo-procon2017-qual/tasks/yahoo_procon2017_qual_c)
 - [C - ID](https://atcoder.jp/contests/abc113/tasks/abc113_c)
 - [C - 友達の友達](https://atcoder.jp/contests/abc016/tasks/abc016_3)
