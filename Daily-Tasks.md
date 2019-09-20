@@ -1,4 +1,4 @@
-- 09.17 https://atcoder.jp/contests/cf17-final/tasks/cf17_final_c
+- 09.17 ✓ https://atcoder.jp/contests/cf17-final/tasks/cf17_final_c
 - 09.11 ✓ https://atcoder.jp/contests/abc111/tasks/arc103_a
 - 09.09 ✓ https://atcoder.jp/contests/yahoo-procon2017-qual/tasks/yahoo_procon2017_qual_c
 - 09.09 ✓ https://atcoder.jp/contests/code-festival-2015-relay/tasks/cf_2015_relay_c
