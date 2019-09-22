@@ -1,5 +1,6 @@
 - [C - Attack Survival](https://atcoder.jp/contests/abc141/tasks/abc141_c)
 - [B - okyoech](https://atcoder.jp/contests/ttpc2019/tasks/ttpc2019_b)
+- [D - Megalomania](https://atcoder.jp/contests/abc131/tasks/abc131_d)
 - [B - Foods Loved by Everyone](https://atcoder.jp/contests/abc118/tasks/abc118_b)
 - [C - ID](https://atcoder.jp/contests/abc113/tasks/abc113_c)
 - [A - AKIBA](https://atcoder.jp/contests/cf17-final/tasks/cf17_final_a)
