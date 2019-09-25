@@ -2,6 +2,8 @@
 - [B - okyoech](https://atcoder.jp/contests/ttpc2019/tasks/ttpc2019_b)
 - [D - Megalomania](https://atcoder.jp/contests/abc131/tasks/abc131_d)
 - [A - Security](https://atcoder.jp/contests/abc131/tasks/abc131_a)
+- [B - Guidebook](https://atcoder.jp/contests/abc128/tasks/abc128_b)
+- [C - Prison](https://atcoder.jp/contests/abc127/tasks/abc127_c)
 - [C - Energy Drink Collector](https://atcoder.jp/contests/abc121/tasks/abc121_c)
 - [B - Foods Loved by Everyone](https://atcoder.jp/contests/abc118/tasks/abc118_b)
 - [C - ID](https://atcoder.jp/contests/abc113/tasks/abc113_c)
