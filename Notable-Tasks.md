@@ -1,3 +1,5 @@
+- [ABC 142 E - Get Everything](https://atcoder.jp/contests/abc142/tasks/abc142_e)
+  - DP
 - [ABC 140 F - Many Slimes](https://atcoder.jp/contests/abc140/tasks/abc140_f)
   - Slimes
 - [ABC 139 F - Engines](https://atcoder.jp/contests/abc139/tasks/abc139_f)
@@ -26,6 +28,10 @@
   - Simple DP
 - [ABC 132 D - Blue and Red Balls](https://atcoder.jp/contests/abc132/tasks/abc132_d)
   - nCr mod
+- [ABC 130 E - Common Subsequence](https://atcoder.jp/contests/abc130/tasks/abc130_e)
+  - DP
+- [ABC 129 E - Sum Equals Xor](https://atcoder.jp/contests/abc129/tasks/abc129_e)
+  - DP
 - [MSOL C - Best-of-(2n-1)](https://atcoder.jp/contests/m-solutions2019/tasks/m_solutions2019_c)
   - Rational Numbers
 - [ABC 097 D - Equals](https://atcoder.jp/contests/abc097/tasks/arc097_b)
