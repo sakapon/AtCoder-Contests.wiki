@@ -34,5 +34,3 @@
   - DP
 - [MSOL C - Best-of-(2n-1)](https://atcoder.jp/contests/m-solutions2019/tasks/m_solutions2019_c)
   - Rational Numbers
-- [ABC 097 D - Equals](https://atcoder.jp/contests/abc097/tasks/arc097_b)
-  - Union Find
