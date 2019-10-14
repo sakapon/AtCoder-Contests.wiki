@@ -26,8 +26,12 @@
   - Combination
 - [ABC 132 F - Small Products](https://atcoder.jp/contests/abc132/tasks/abc132_f)
   - Simple DP
+- [ABC 132 E - Hopscotch Addict](https://atcoder.jp/contests/abc132/tasks/abc132_e)
+  - BFS
 - [ABC 132 D - Blue and Red Balls](https://atcoder.jp/contests/abc132/tasks/abc132_d)
   - nCr mod
+- [ABC 131 F - Must Be Rectangular!](https://atcoder.jp/contests/abc131/tasks/abc131_f)
+  - Union-Find
 - [ABC 130 E - Common Subsequence](https://atcoder.jp/contests/abc130/tasks/abc130_e)
   - DP
 - [ABC 129 E - Sum Equals Xor](https://atcoder.jp/contests/abc129/tasks/abc129_e)
