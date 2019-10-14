@@ -1,5 +1,5 @@
 - [ABC 097 D - Equals](https://atcoder.jp/contests/abc097/tasks/arc097_b)
-  - Union Find
+  - Union-Find
 - [ABC 062 D - 3N Numbers](https://atcoder.jp/contests/abc062/tasks/arc074_b)
   - Priority Queue
 - [ABC 006 D - トランプ挿入ソート](https://atcoder.jp/contests/abc006/tasks/abc006_4)
