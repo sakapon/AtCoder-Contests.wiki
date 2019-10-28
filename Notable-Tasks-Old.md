@@ -1,3 +1,5 @@
+- [KUPC 2018 D - ロストテクノロジー](https://atcoder.jp/contests/kupc2018/tasks/kupc2018_d)
+  - Binary Search
 - [ABC 097 D - Equals](https://atcoder.jp/contests/abc097/tasks/arc097_b)
   - Union-Find
 - [ABC 062 D - 3N Numbers](https://atcoder.jp/contests/abc062/tasks/arc074_b)
