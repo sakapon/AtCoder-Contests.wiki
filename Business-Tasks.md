@@ -1,3 +1,5 @@
+- [C - Slimes](https://atcoder.jp/contests/abc143/tasks/abc143_c)
+- [B - Roller Coaster](https://atcoder.jp/contests/abc142/tasks/abc142_b)
 - [C - Attack Survival](https://atcoder.jp/contests/abc141/tasks/abc141_c)
 - [B - okyoech](https://atcoder.jp/contests/ttpc2019/tasks/ttpc2019_b)
 - [D - Megalomania](https://atcoder.jp/contests/abc131/tasks/abc131_d)
@@ -7,6 +9,7 @@
 - [C - Energy Drink Collector](https://atcoder.jp/contests/abc121/tasks/abc121_c)
 - [B - Foods Loved by Everyone](https://atcoder.jp/contests/abc118/tasks/abc118_b)
 - [C - ID](https://atcoder.jp/contests/abc113/tasks/abc113_c)
+- [C - Sentou](https://atcoder.jp/contests/abc060/tasks/arc073_a)
 - [A - AKIBA](https://atcoder.jp/contests/cf17-final/tasks/cf17_final_a)
 - [C - 検索](https://atcoder.jp/contests/yahoo-procon2017-qual/tasks/yahoo_procon2017_qual_c)
 - [C - 友達の友達](https://atcoder.jp/contests/abc016/tasks/abc016_3)
