@@ -10,6 +10,7 @@
   - 鶴亀算
 - [ARC 005 C - 器物損壊！高橋君](https://atcoder.jp/contests/arc005/tasks/arc005_3)
 - [ARC 003 C - 暗闇帰り道](https://atcoder.jp/contests/arc003/tasks/arc003_3)
+- [天下一 2012 A - ぶんたん](https://atcoder.jp/contests/tenka1-2012-final/tasks/tenka1_2012_final_a)
 - [AtCoder Typical Contest 002](https://atcoder.jp/contests/atc002)
 - [AtCoder Typical Contest 001](https://atcoder.jp/contests/atc001)
 - [Typical DP Contest](https://atcoder.jp/contests/tdpc)
