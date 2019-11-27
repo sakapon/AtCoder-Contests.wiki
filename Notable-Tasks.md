@@ -1,3 +1,5 @@
+- [ABC 145 C - Average Length](https://atcoder.jp/contests/abc145/tasks/abc145_c)
+  - Combination
 - [ABC 144 E - Gluttony](https://atcoder.jp/contests/abc144/tasks/abc144_e)
   - Binary Search
 - [ABC 142 E - Get Everything](https://atcoder.jp/contests/abc142/tasks/abc142_e)
