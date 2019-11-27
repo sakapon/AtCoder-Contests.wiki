@@ -44,3 +44,5 @@
   - Rational Numbers
 - [ABC 120 D - Decayed Bridges](https://atcoder.jp/contests/abc120/tasks/abc120_d)
   - Union-Find, Reverse
+- [ABC 119 D - Lazy Faith](https://atcoder.jp/contests/abc119/tasks/abc119_d)
+  - Binary Search
