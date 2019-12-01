@@ -1,3 +1,5 @@
+- [ABC 145 F - Laminate](https://atcoder.jp/contests/abc145/tasks/abc145_f)
+  - DP
 - [ABC 145 C - Average Length](https://atcoder.jp/contests/abc145/tasks/abc145_c)
   - Combination
 - [ABC 144 E - Gluttony](https://atcoder.jp/contests/abc144/tasks/abc144_e)
@@ -38,6 +40,8 @@
   - Union-Find
 - [ABC 130 E - Common Subsequence](https://atcoder.jp/contests/abc130/tasks/abc130_e)
   - DP
+- [ABC 129 F - Takahashi's Basics in Education and Learning](https://atcoder.jp/contests/abc129/tasks/abc129_f)
+  - Matrix
 - [ABC 129 E - Sum Equals Xor](https://atcoder.jp/contests/abc129/tasks/abc129_e)
   - DP
 - [MSOL C - Best-of-(2n-1)](https://atcoder.jp/contests/m-solutions2019/tasks/m_solutions2019_c)
