@@ -7,6 +7,7 @@
 - [B - Guidebook](https://atcoder.jp/contests/abc128/tasks/abc128_b)
 - [C - Prison](https://atcoder.jp/contests/abc127/tasks/abc127_c)
 - [C - Energy Drink Collector](https://atcoder.jp/contests/abc121/tasks/abc121_c)
+- [B - Digital Gifts](https://atcoder.jp/contests/abc119/tasks/abc119_b)
 - [B - Foods Loved by Everyone](https://atcoder.jp/contests/abc118/tasks/abc118_b)
 - [C - ID](https://atcoder.jp/contests/abc113/tasks/abc113_c)
 - [A - AKIBA](https://atcoder.jp/contests/cf17-final/tasks/cf17_final_a)
