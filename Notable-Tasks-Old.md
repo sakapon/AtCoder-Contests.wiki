@@ -4,6 +4,8 @@
   - Union-Find
 - [ABC 092 C - Traveling Plan](https://atcoder.jp/contests/abc092/tasks/arc093_a)
 - [ABC 091 C - 2D Plane 2N Points](https://atcoder.jp/contests/abc091/tasks/arc092_a)
+- [ABC 086 D - Checker](https://atcoder.jp/contests/abc086/tasks/arc089_b)
+  - 累積和
 - [ABC 062 D - 3N Numbers](https://atcoder.jp/contests/abc062/tasks/arc074_b)
   - Priority Queue
 - [ABC 006 D - トランプ挿入ソート](https://atcoder.jp/contests/abc006/tasks/abc006_4)
