@@ -22,6 +22,8 @@
   - Directed Graph
 - [ABC 137 D - Summer Vacation](https://atcoder.jp/contests/abc137/tasks/abc137_d)
   - Sorted Queue
+- [ABC 136 F - Enclosed Points](https://atcoder.jp/contests/abc136/tasks/abc136_f)
+  - 平方分割
 - [ABC 135 E - Golf](https://atcoder.jp/contests/abc135/tasks/abc135_e)
   - Vector
 - [ABC 135 D - Digits Parade](https://atcoder.jp/contests/abc135/tasks/abc135_d)
