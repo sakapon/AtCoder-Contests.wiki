@@ -1,11 +1,15 @@
-- GCD, LCM
-- Power
+- Math
+  - GCD, LCM
+  - Power
+  - Triangular
 - Modular
   - For Negative
   - Inverse
+  - nCr, nPr, Factorial
 - Permutation
 - Combination
 - Binary Search
 - Vector, Matrix
 - Sorted List
 - Sorted Queue
+- [Templates](Templates)
