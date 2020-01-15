@@ -1,0 +1,1 @@
+- [二分探索のライブラリ化](https://sakapon.wordpress.com/2019/12/20/binary-search/)
