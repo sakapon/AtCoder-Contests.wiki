@@ -6,10 +6,12 @@
   - For Negative
   - Inverse
   - nCr, nPr, Factorial
-- Permutation
-- Combination
+- Combination, Permutation
+- Grouping
+  - Sequential
 - Binary Search
 - Vector, Matrix
 - Sorted List
 - Sorted Queue
+- Union-Find
 - [Templates](Templates)
