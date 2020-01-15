@@ -3,11 +3,17 @@
 - 逆順に処理
 - [Array クラス](https://docs.microsoft.com/ja-jp/dotnet/api/system.array)のメソッド
 
+## 注意
+- 数値の型・範囲 (long, double)
+- 添え字 (1-indexed)
+  - `dp[n + 1]`
+- 変数を更新する順序
+
 ## 二分探索
 - Array.BinarySearch メソッドや List.BinarySearch メソッドでは、重複する値を検索する場合、その最初のインデックスが返ってくるとは限りません。
 - [二分探索のライブラリ化](https://sakapon.wordpress.com/2019/12/20/binary-search/)
 
-## 注意
+## 開発環境の注意
 - C# 6
 - タブ
 - 名前空間
