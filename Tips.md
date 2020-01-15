@@ -16,4 +16,5 @@
 - [Array クラス](https://docs.microsoft.com/ja-jp/dotnet/api/system.array)のメソッド
 
 ## 二分探索
+- Array.BinarySearch メソッドや List.BinarySearch メソッドでは、重複する値を検索する場合、その最初のインデックスが返ってくるとは限りません。
 - [二分探索のライブラリ化](https://sakapon.wordpress.com/2019/12/20/binary-search/)
