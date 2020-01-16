@@ -8,10 +8,16 @@
 - 添え字 (1-indexed)
   - `dp[n + 1]`
 - 変数を更新する順序
+- 最大値・最小値の初期値
+  - `int.MinValue, 0, int.MaxValue`
 
 ## 二分探索
 - Array.BinarySearch メソッドや List.BinarySearch メソッドでは、重複する値を検索する場合、その最初のインデックスが返ってくるとは限りません。
 - [二分探索のライブラリ化](https://sakapon.wordpress.com/2019/12/20/binary-search/)
+
+## 再帰による全探索
+- Action を渡す
+- https://atcoder.jp/contests/past201912-open/tasks/past201912_g
 
 ## 開発環境の注意
 - C# 6
