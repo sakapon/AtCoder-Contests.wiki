@@ -1,5 +1,12 @@
 - [平面の幅優先探索](https://github.com/sakapon/AtCoder-Contests/blob/master/CSharp/Contests/ATC002/A2.cs)
 
+## 2 の冪
+
+```c#
+var p2 = Enumerable.Range(0, 31).Select(i => 1 << i).ToArray();
+var p2 = Enumerable.Range(0, 63).Select(i => 1L << i).ToArray();
+```
+
 ## Typical Contests
 - [AtCoder Typical Contest 001](https://atcoder.jp/contests/atc001)
 - [AtCoder Typical Contest 002](https://atcoder.jp/contests/atc002)
