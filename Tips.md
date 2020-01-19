@@ -2,6 +2,7 @@
 - 二分探索
 - 逆順に処理
 - [Array クラス](https://docs.microsoft.com/ja-jp/dotnet/api/system.array)のメソッド
+- ビットフラグで状態を表す
 
 ## 注意
 - 数値の型・範囲 (long, double)
