@@ -13,5 +13,5 @@ var p2 = Enumerable.Range(0, 63).Select(i => 1L << i).ToArray();
 - [AtCoder Typical Contest 002](https://atcoder.jp/contests/atc002)
 - [Chokudai SpeedRun 001](https://atcoder.jp/contests/chokudai_S001)
 - [Chokudai SpeedRun 002](https://atcoder.jp/contests/chokudai_S002)
-- [Typical DP Contest](https://atcoder.jp/contests/tdpc)
-- [Educational DP Contest](https://atcoder.jp/contests/dp)
+- [Typical DP Contest (2013)](https://atcoder.jp/contests/tdpc)
+- [Educational DP Contest (2019)](https://atcoder.jp/contests/dp)
