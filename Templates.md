@@ -1,4 +1,5 @@
 - [平面の幅優先探索](https://github.com/sakapon/AtCoder-Contests/blob/contests-2020/CSharp/Contests/ATC002/A2.cs)
+- [bit DP](https://github.com/sakapon/AtCoder-Contests/blob/contests-2020/CSharp/PAST/PAST201912/I.cs)
 
 ## 2 の冪
 
