@@ -1,3 +1,5 @@
+- 2019-08: Mono 4.6.2, C# 6
+
 ## C# 6 Features
 - using static
 - `$"{x} {y}"`
