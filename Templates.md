@@ -8,6 +8,13 @@ var p2 = Enumerable.Range(0, 31).Select(i => 1 << i).ToArray();
 var p2 = Enumerable.Range(0, 63).Select(i => 1L << i).ToArray();
 ```
 
+## 累積和 (Cumulative Sum)
+
+```c#
+var s = new long[n + 1];
+for (int i = 0; i < n; i++) s[i + 1] = s[i] + a[i];
+```
+
 ## 階乗 (Factorial)
 
 ```c#
