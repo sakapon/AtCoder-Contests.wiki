@@ -1,5 +1,6 @@
 ## アイデア
 - 二分探索
+- 01 でマスクする
 - 逆順に処理
 - [Array クラス](https://docs.microsoft.com/ja-jp/dotnet/api/system.array)のメソッド
 - ビットフラグで状態を表す
