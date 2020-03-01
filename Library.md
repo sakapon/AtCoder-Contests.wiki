@@ -1,6 +1,5 @@
 - Math
-  - Number
-    - GCD, LCM
+  - [Number](Library-(Number))
   - Power
   - Triangular
   - Combination, Permutation
