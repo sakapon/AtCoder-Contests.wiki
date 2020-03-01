@@ -1,12 +1,13 @@
 - Math
-  - GCD, LCM
+  - Number
+    - GCD, LCM
   - Power
   - Triangular
+  - Combination, Permutation
 - Modular
   - For Negative
   - Inverse
   - nCr, nPr, Factorial
-- Combination, Permutation
 - Grouping
   - Sequential
 - Binary Search
