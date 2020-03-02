@@ -1,9 +1,9 @@
 - Math
+  - Combinatorics
+    - Permutation, Combination, Power
   - [Primes](Library-(Primes))
   - Power
   - Triangular
-  - Combinatorics
-    - Permutation, Combination, Power
 - Modular
   - For Negative
   - Inverse
