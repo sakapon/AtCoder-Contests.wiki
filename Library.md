@@ -1,5 +1,5 @@
 - Math
-  - [Number](Library-(Number))
+  - [Primes](Library-(Primes))
   - Power
   - Triangular
   - Combination, Permutation
