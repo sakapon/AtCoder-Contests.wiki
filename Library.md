@@ -2,7 +2,8 @@
   - [Primes](Library-(Primes))
   - Power
   - Triangular
-  - Combination, Permutation
+  - Combinatorics
+    - Permutation, Combination, Power
 - Modular
   - For Negative
   - Inverse
