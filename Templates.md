@@ -5,7 +5,7 @@
 
 ```c#
 var s = new long[n + 1];
-for (int i = 0; i < n; i++) s[i + 1] = s[i] + a[i];
+for (int i = 0; i < n; ++i) s[i + 1] = s[i] + a[i];
 ```
 
 ## 2 の冪 (Power)
@@ -28,7 +28,7 @@ for (int i = 0; i < n; ++i) p[i + 1] = p[i] * b;
 ```c#
 var f = new long[n + 1];
 f[0] = 1;
-for (int i = 1; i <= n; i++) f[i] = f[i - 1] * i;
+for (int i = 1; i <= n; ++i) f[i] = f[i - 1] * i;
 ```
 
 ## フィボナッチ数列
@@ -36,7 +36,7 @@ for (int i = 1; i <= n; i++) f[i] = f[i - 1] * i;
 ```c#
 var f = new long[n + 1];
 f[1] = f[0] = 1;
-for (int i = 2; i <= n; i++) f[i] = f[i - 1] + f[i - 2];
+for (int i = 2; i <= n; ++i) f[i] = f[i - 1] + f[i - 2];
 ```
 
 ## 整数をビットフラグに変換
