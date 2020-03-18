@@ -1,2 +1,4 @@
+- [Panasonic C - Sqrt Inequality](https://atcoder.jp/contests/panasonic2020/tasks/panasonic2020_c)
+  - Values
 - [ABC 152 D - Handstand 2](https://atcoder.jp/contests/abc152/tasks/abc152_d)
   - Memo
