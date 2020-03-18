@@ -31,7 +31,7 @@ f[0] = 1;
 for (int i = 1; i <= n; ++i) f[i] = f[i - 1] * i;
 ```
 
-## フィボナッチ数列
+## Fibonacci Sequence
 
 ```c#
 var f = new long[n + 1];
