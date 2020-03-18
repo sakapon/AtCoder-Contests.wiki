@@ -1,3 +1,6 @@
+- Collections
+  - Binary Search
+  - Sorted List
 - Math
   - Combinatorics
     - Permutation, Combination, Power
@@ -8,11 +11,11 @@
   - For Negative
   - Inverse
   - nCr, nPr, Factorial
-- Grouping
-  - Sequential
-- Binary Search
-- Vector, Matrix
-- Sorted List
-- Sorted Queue
-- Union-Find
+- LINQ
+  - Sequential Grouping
+- Trees
+  - Priority Queue (Heap)
+  - Union-Find
+- Values
+  - Vector, Matrix
 - [Templates](Templates)
