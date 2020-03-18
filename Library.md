@@ -1,4 +1,5 @@
 - Collections
+  - Array
   - Binary Search
   - Sorted List
 - Math
@@ -7,15 +8,15 @@
   - [Primes](Library-(Primes))
   - Power
   - Triangular
-- Modular
-  - For Negative
-  - Inverse
-  - nCr, nPr, Factorial
 - LINQ
   - Sequential Grouping
 - Trees
   - Priority Queue (Heap)
   - Union-Find
 - Values
+  - Modular
+    - For Negative
+    - Inverse
+    - nCr, nPr, Factorial
   - Vector, Matrix
 - [Templates](Templates)
