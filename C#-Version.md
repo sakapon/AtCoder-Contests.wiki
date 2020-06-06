@@ -1,4 +1,5 @@
 - 2019-08: Mono 4.6.2, C# 6
+- 2020-04: Mono-csc 3.5.0, C# 7.3?
 
 ## C# 6 Features
 - using static
