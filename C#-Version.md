@@ -2,7 +2,7 @@
 - 2020-04:
   - .NET Core 3.1.201, C# 8.0
   - Mono-mcs 6.8.0.105, C# 7.2
-  - Mono-csc 3.5.0, C# 8.0?
+  - Mono-csc 3.5.0, C# 8.0
 
 ## C# 6 Features
 - using static
