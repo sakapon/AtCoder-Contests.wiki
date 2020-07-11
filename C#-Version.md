@@ -21,3 +21,7 @@
 - Out Var `out var i`
 - Pattern Matching `o is int i`
 - Literal `1_000_000`
+
+## C# 8 Features
+- Switch Expression
+- Index / Range
