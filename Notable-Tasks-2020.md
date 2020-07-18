@@ -2,6 +2,8 @@
   - Data Structure
 - [PAST 202005 J - 回転寿司](https://atcoder.jp/contests/past202005-open/tasks/past202005_j)
   - Binary Search
+- [PAST 202004 N - ビルの建設](https://atcoder.jp/contests/past202004-open/tasks/past202004_n)
+  - Segment Tree
 - [ABC 155 D - Pairs](https://atcoder.jp/contests/abc155/tasks/abc155_d)
   - Binary Search
 - [Panasonic C - Sqrt Inequality](https://atcoder.jp/contests/panasonic2020/tasks/panasonic2020_c)
