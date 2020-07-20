@@ -1,3 +1,5 @@
+- [PAST 202005 N - 入れ替えと並び替え](https://atcoder.jp/contests/past202005-open/tasks/past202005_n)
+  - Segment Tree, Others
 - [PAST 202005 K - コンテナの移動](https://atcoder.jp/contests/past202005-open/tasks/past202005_k)
   - Data Structure
 - [PAST 202005 J - 回転寿司](https://atcoder.jp/contests/past202005-open/tasks/past202005_j)
