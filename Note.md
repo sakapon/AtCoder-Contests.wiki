@@ -3,10 +3,15 @@
 - 幅優先探索 (BFS)
 - 深さ優先探索 (DFS)
 - 二分探索
+- 剰余逆元
+- 転倒数
+- 最長共通部分列 (LCS)
+- 最長増加部分列 (LIS)
 - 動的計画法
 - ビット全探索、ビットDP
 - 優先度付きキュー
 - Union-Find
+- 平方分割
 - 座標圧縮
 - Dijkstra法
 - Euler Tour
@@ -23,3 +28,9 @@
 - HL分解
 - Fenwick tree
 - 平面走査法
+- 最小費用流
+- 最適二分探索木
+- 高速フーリエ変換
+- Boruvka法
+- RMQ
+- sparse table
