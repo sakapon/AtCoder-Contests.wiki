@@ -16,26 +16,33 @@
 - 動的計画法
 - ビット全探索、ビットDP
 - 優先度付きキュー
-- Union-Find
+  - 二分ヒープ
+- Union-Find木
 - 平方分割
 - 座標圧縮
-- Dijkstra法
 - Euler Tour
 - ダブリング
 - 最小共通祖先 (LCA)
-- Kruskal法
-- Prim法
 - セグメント木
 - 並列二分探索
+
+グラフ
+- Dijkstra法
+- Bellman–Ford法
+- Warshall–Floyd法
+- Kruskal法
+- Prim法
 
 ## 未使用
 - HL分解
 - Fenwick tree
 - 平面走査法
-- 最小費用流
 - 最適二分探索木
 - 平衡二分探索木
 - 高速フーリエ変換
 - Boruvka法
 - RMQ
 - sparse table
+- 最大流問題
+- 最小費用流
+- トポロジカルソート
