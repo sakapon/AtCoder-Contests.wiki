@@ -49,3 +49,4 @@
 - RMQ
 - sparse table
 - トポロジカルソート
+- Dinic法
