@@ -1,5 +1,7 @@
 ## Contests
-- [PAST 2019-12](https://atcoder.jp/contests/past201912-open)
+- [PAST 201912](https://atcoder.jp/contests/past201912-open)
+- [PAST 202004](https://atcoder.jp/contests/past202004-open)
+- [PAST 202005](https://atcoder.jp/contests/past202005-open)
 - [ABC 153](https://atcoder.jp/contests/abc153)
 
 ## Tasks
