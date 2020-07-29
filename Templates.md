@@ -52,3 +52,7 @@ var fs = new BitArray(new[] { x });
 - [Chokudai SpeedRun 002](https://atcoder.jp/contests/chokudai_S002)
 - [Typical DP Contest (2013)](https://atcoder.jp/contests/tdpc)
 - [Educational DP Contest (2019)](https://atcoder.jp/contests/dp)
+- [ABC 153](https://atcoder.jp/contests/abc153)
+- [PAST 201912](https://atcoder.jp/contests/past201912-open)
+- [PAST 202004](https://atcoder.jp/contests/past202004-open)
+- [PAST 202005](https://atcoder.jp/contests/past202005-open)
