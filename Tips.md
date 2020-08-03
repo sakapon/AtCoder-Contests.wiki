@@ -33,3 +33,4 @@
 - [C# 演算子 (C# リファレンス)](https://docs.microsoft.com/ja-jp/dotnet/csharp/language-reference/operators/)
 - [標準の数値書式指定文字列](https://docs.microsoft.com/ja-jp/dotnet/standard/base-types/standard-numeric-format-strings)
 - [.NET の正規表現](https://docs.microsoft.com/ja-jp/dotnet/standard/base-types/regular-expressions)
+- [Avant-Garde Code](https://avant-garde-code.hatenablog.com/)
