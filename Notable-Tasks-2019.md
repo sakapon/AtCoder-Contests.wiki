@@ -50,6 +50,8 @@
   - DP
 - [MSOL C - Best-of-(2n-1)](https://atcoder.jp/contests/m-solutions2019/tasks/m_solutions2019_c)
   - Rational Numbers
+- [ExaWizards D - Modulo Operations](https://atcoder.jp/contests/exawizards2019/tasks/exawizards2019_d)
+  - DP
 - [ABC 120 D - Decayed Bridges](https://atcoder.jp/contests/abc120/tasks/abc120_d)
   - Union-Find, Reverse
 - [ABC 119 D - Lazy Faith](https://atcoder.jp/contests/abc119/tasks/abc119_d)
