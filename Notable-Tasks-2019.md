@@ -56,3 +56,5 @@
   - Union-Find, Reverse
 - [ABC 119 D - Lazy Faith](https://atcoder.jp/contests/abc119/tasks/abc119_d)
   - Binary Search
+- [Yahoo D - Ears](https://atcoder.jp/contests/yahoo-procon2019-qual/tasks/yahoo_procon2019_qual_d)
+  - DP
