@@ -26,7 +26,7 @@
 - Euler Tour
 - ダブリング
 - 最小共通祖先 (LCA)
-- 区間木 (segment tree)
+- セグメント木 (segment tree)
   - 平衡二分探索木
 - 並列二分探索
 
@@ -50,3 +50,5 @@
 - sparse table
 - トポロジカルソート
 - Dinic法
+- 遅延セグメント木
+- Manacher
