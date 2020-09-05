@@ -4,6 +4,8 @@
   - Plane
 - [ABC 097 D - Equals](https://atcoder.jp/contests/abc097/tasks/arc097_b)
   - Union-Find
+- [ARC 094 E - Tozan and Gezan](https://atcoder.jp/contests/arc094/tasks/arc094_c)
+  - Short LINQ
 - [ABC 092 C - Traveling Plan](https://atcoder.jp/contests/abc092/tasks/arc093_a)
 - [ABC 091 C - 2D Plane 2N Points](https://atcoder.jp/contests/abc091/tasks/arc092_a)
 - [ABC 086 D - Checker](https://atcoder.jp/contests/abc086/tasks/arc089_b)
