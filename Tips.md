@@ -28,7 +28,11 @@ Console.WriteLine の呼び出し回数が多い場合は遅くなる。
 (1) string.Join
 
 ```cs
-Console.WriteLine(string.Join("\n", a));
+// 最初
+var r = new List<int>();
+
+// 最後
+Console.WriteLine(string.Join("\n", r));
 ```
 
 (2) AutoFlush = false
