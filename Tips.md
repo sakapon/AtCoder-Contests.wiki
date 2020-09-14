@@ -14,6 +14,9 @@
 - 変数を更新する順序
 - 最大値・最小値の初期値
   - `int.MinValue, 0, int.MaxValue`
+- ループ中でのリストの削除
+  - ループ変数を予めキャッシュ
+- DFS の中では、IList 以外の foreach はしない
 
 ## 二分探索
 - Array.BinarySearch メソッドや List.BinarySearch メソッドでは、重複する値を検索する場合、その最初のインデックスが返ってくるとは限りません。
