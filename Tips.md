@@ -43,7 +43,7 @@ Console.WriteLine(string.Join("\n", r));
 
 ```cs
 // 最初
-Console.SetOut(new StreamWriter(Console.OpenStandardOutput()) { AutoFlush = false });
+Console.SetOut(new System.IO.StreamWriter(Console.OpenStandardOutput()) { AutoFlush = false });
 
 // 最後
 Console.Out.Flush();
