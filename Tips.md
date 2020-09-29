@@ -26,29 +26,6 @@
 - Action を渡す
 - https://atcoder.jp/contests/past201912-open/tasks/past201912_g
 
-## 出力
-Console.WriteLine の呼び出し回数が多い場合は遅くなる。
-
-(1) string.Join
-
-```cs
-// 最初
-var r = new List<int>();
-
-// 最後
-Console.WriteLine(string.Join("\n", r));
-```
-
-(2) AutoFlush = false
-
-```cs
-// 最初
-Console.SetOut(new System.IO.StreamWriter(Console.OpenStandardOutput()) { AutoFlush = false });
-
-// 最後
-Console.Out.Flush();
-```
-
 ## 開発環境の注意
 - C# 6
 - タブ
