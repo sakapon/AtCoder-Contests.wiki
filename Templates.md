@@ -45,6 +45,29 @@ for (int i = 2; i <= n; ++i) f[i] = f[i - 1] + f[i - 2];
 var fs = new BitArray(new[] { x });
 ```
 
+## 出力
+Console.WriteLine の呼び出し回数が多い場合は遅くなる。
+
+(1) string.Join
+
+```cs
+// 最初
+var r = new List<int>();
+
+// 最後
+Console.WriteLine(string.Join("\n", r));
+```
+
+(2) AutoFlush = false
+
+```cs
+// 最初
+Console.SetOut(new System.IO.StreamWriter(Console.OpenStandardOutput()) { AutoFlush = false });
+
+// 最後
+Console.Out.Flush();
+```
+
 ## Typical Contests
 - [AtCoder Typical Contest 001](https://atcoder.jp/contests/atc001)
 - [AtCoder Typical Contest 002](https://atcoder.jp/contests/atc002)
