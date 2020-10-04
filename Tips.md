@@ -17,6 +17,7 @@
 - ループ中でのリストの削除
   - ループ変数を予めキャッシュ
 - DFS の中では、IList 以外の foreach はしない
+- `new int[n].Select(_ => Read()).ToArray();` を使っても for 文を使っても、実行時間はそれほど変わらない (メモリ使用量は変わる)。
 
 ## 二分探索
 - Array.BinarySearch メソッドや List.BinarySearch メソッドでは、重複する値を検索する場合、その最初のインデックスが返ってくるとは限りません。
