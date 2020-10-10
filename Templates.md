@@ -45,6 +45,14 @@ for (int i = 2; i <= n; ++i) f[i] = f[i - 1] + f[i - 2];
 var fs = new BitArray(new[] { x });
 ```
 
+## const
+const で処理速度を改善
+
+```cs
+const long M = 1000000007;
+const long M = 998244353;
+```
+
 ## 出力
 Console.WriteLine の呼び出し回数が多い場合は遅くなる。
 
