@@ -45,8 +45,18 @@ for (int i = 2; i <= n; ++i) f[i] = f[i - 1] + f[i - 2];
 var fs = new BitArray(new[] { x });
 ```
 
+## 座標圧縮
+y だけ圧縮すれば済むこともあります。
+
+```cs
+var xs = rs.Select(r => r[0]).Concat(rs.Select(r => r[2])).Distinct().OrderBy(v => v).ToArray();
+var xd = Enumerable.Range(0, xs.Length).ToDictionary(i => xs[i]);
+var ys = rs.Select(r => r[1]).Concat(rs.Select(r => r[3])).Distinct().OrderBy(v => v).ToArray();
+var yd = Enumerable.Range(0, ys.Length).ToDictionary(i => ys[i]);
+```
+
 ## const
-const で処理速度を改善
+const で処理速度を改善できます。
 
 ```cs
 const long M = 1000000007;
@@ -54,7 +64,7 @@ const long M = 998244353;
 ```
 
 ## 出力
-Console.WriteLine の呼び出し回数が多い場合は遅くなる。
+Console.WriteLine の呼び出し回数が多い場合は遅くなります。
 
 (1) string.Join
 
@@ -77,6 +87,7 @@ Console.Out.Flush();
 ```
 
 ## Typical Contests
+- [AtCoder Library Practice Contest](https://atcoder.jp/contests/practice2)
 - [AtCoder Typical Contest 001](https://atcoder.jp/contests/atc001)
 - [AtCoder Typical Contest 002](https://atcoder.jp/contests/atc002)
 - [Chokudai SpeedRun 001](https://atcoder.jp/contests/chokudai_S001)
