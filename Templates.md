@@ -1,6 +1,18 @@
 - [平面の幅優先探索](https://github.com/sakapon/AtCoder-Contests/blob/contests-2020/CSharp/Contests/ATC002/A2.cs)
 - [bit DP](https://github.com/sakapon/AtCoder-Contests/blob/master/CSharp/PAST/PAST201912/I.cs)
 
+## 入力 (2 変数)
+
+```cs
+	static int[] Read() => Array.ConvertAll(Console.ReadLine().Split(), int.Parse);
+	static void Main()
+	{
+		var h = Read();
+		int n = h[0], m = h[1];
+		var ps = Array.ConvertAll(new int[n], _ => Read());
+	}
+```
+
 ## 累積和 (Cumulative Sum)
 
 ```c#
