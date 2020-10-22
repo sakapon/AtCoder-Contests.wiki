@@ -13,6 +13,18 @@
 	}
 ```
 
+マスの場合:
+```cs
+	static int[] Read() => Array.ConvertAll(Console.ReadLine().Split(), int.Parse);
+	static void Main()
+	{
+		var z = Read();
+		int h = z[0], w = z[1];
+		var c = Array.ConvertAll(new int[h], _ => Read());
+		var s = Array.ConvertAll(new int[h], _ => Console.ReadLine());
+	}
+```
+
 ## 累積和 (Cumulative Sum)
 
 ```c#
