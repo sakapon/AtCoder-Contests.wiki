@@ -6,11 +6,12 @@
 - 二分探索
 - 01 でマスクする
 - 逆順に処理
+- 連結性と Union-Find
 - 2つ・4つの領域に分割する
-- [Array クラス](https://docs.microsoft.com/ja-jp/dotnet/api/system.array)のメソッド
 - ビットフラグで状態を表す
   - とくに 24 以下のとき
   - アルファベットも
+- [Array クラス](https://docs.microsoft.com/ja-jp/dotnet/api/system.array)のメソッド
 
 ## 注意
 - 数値の型・範囲 (long, double)
