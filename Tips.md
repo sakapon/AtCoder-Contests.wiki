@@ -22,8 +22,10 @@
   - `int.MinValue, 0, int.MaxValue`
 - ループ中でのリストの削除
   - ループ変数を予めキャッシュ
+- `IList<T>` 型のインデクサーへのアクセスはとても遅い。`T[]` や `List<T>` のままで使う
 - DFS の中では、IList 以外の foreach はしない
-- `new int[n].Select(_ => Read()).ToArray();` を使っても for 文を使っても、実行時間はそれほど変わらない (メモリ使用量は変わる)。
+  - `T[]` や `List<T>` など、インデクサーは OK。`HashSet<T>` など、列挙すると遅い
+- `new int[n].Select(_ => Read()).ToArray();` を使っても for 文を使っても、実行時間はそれほど変わらない (メモリ使用量は変わる)
 
 ## 二分探索
 - Array.BinarySearch メソッドや List.BinarySearch メソッドでは、重複する値を検索する場合、その最初のインデックスが返ってくるとは限りません。
