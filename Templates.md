@@ -25,6 +25,36 @@
 	}
 ```
 
+## クエリ
+
+```cs
+	static int[] Read() => Array.ConvertAll(Console.ReadLine().Split(), int.Parse);
+	static long[] ReadL() => Array.ConvertAll(Console.ReadLine().Split(), long.Parse);
+	static void Main()
+	{
+		Console.SetOut(new System.IO.StreamWriter(Console.OpenStandardOutput()) { AutoFlush = false });
+		var h = Read();
+		int n = h[0], qc = h[1];
+		var a = ReadL();
+
+		for (int k = 0; k < qc; k++)
+		{
+			var q = Read();
+
+			if (q[0] == 0)
+			{
+			}
+			else if (q[0] == 1)
+			{
+			}
+			else
+			{
+			}
+		}
+		Console.Out.Flush();
+	}
+```
+
 ## 累積和 (Cumulative Sum)
 
 ```c#
