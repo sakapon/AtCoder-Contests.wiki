@@ -36,11 +36,10 @@
 		var h = Read();
 		int n = h[0], qc = h[1];
 		var a = ReadL();
+		var qs = Array.ConvertAll(new bool[qc], _ => Read());
 
-		for (int k = 0; k < qc; k++)
+		foreach (var q in qs)
 		{
-			var q = Read();
-
 			if (q[0] == 0)
 			{
 			}
