@@ -21,6 +21,7 @@
 - Collection Initializer by Extension
 
 ## C# 7 Features
+.NET Standard 2.0
 - Value Tuple
 - Local Function
 - Out Var `out var i`
