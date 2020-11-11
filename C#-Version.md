@@ -21,7 +21,7 @@
 - Collection Initializer by Extension
 
 ## C# 7 Features
-.NET Standard 2.0
+C# 7.3: .NET Standard 2.0
 - Value Tuple
 - Local Function
 - Out Var `out var i`
@@ -29,6 +29,6 @@
 - Literal `1_000_000`
 
 ## C# 8 Features
-.NET Standard 2.1 および .NET Core 3.0
+C# 8.0: .NET Standard 2.1 および .NET Core 3.0
 - Switch Expression
 - Index / Range
