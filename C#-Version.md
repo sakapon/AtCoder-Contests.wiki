@@ -28,5 +28,6 @@
 - Literal `1_000_000`
 
 ## C# 8 Features
+.NET Standard 2.1 および .NET Core 3.0
 - Switch Expression
 - Index / Range
