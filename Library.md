@@ -12,7 +12,7 @@
   - Sequential Grouping
 - Trees
   - Priority Queue (Heap)
-  - Union-Find
+  - Union-Find Tree
 - Values
   - Modular
     - For Negative
