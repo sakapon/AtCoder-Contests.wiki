@@ -3,6 +3,7 @@
   - 全探索、ナイーブ解
   - 本線の戦略
   - コーナーケース
+  - `No` のみを出力するコードを提出してみる
 - 二分探索
 - 2つ・4つの領域に分割する
 - 01 でマスクする
@@ -16,6 +17,9 @@
   - とくに 24 以下のとき
   - アルファベットも
 - [Array クラス](https://docs.microsoft.com/ja-jp/dotnet/api/system.array)のメソッド
+- コレクション クラス
+  - https://docs.microsoft.com/dotnet/api/system.collections.generic
+  - https://docs.microsoft.com/dotnet/api/system.collections.specialized
 
 ## 注意
 - 数値の型・範囲 (long, double)
