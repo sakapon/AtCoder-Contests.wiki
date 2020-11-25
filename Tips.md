@@ -18,6 +18,7 @@
   - アルファベットも
 - [Array クラス](https://docs.microsoft.com/ja-jp/dotnet/api/system.array)のメソッド
 - コレクション クラス
+  - 配列を使わなくても、Dictionary や HashSet でよいことがある
   - https://docs.microsoft.com/dotnet/api/system.collections.generic
   - https://docs.microsoft.com/dotnet/api/system.collections.specialized
 
