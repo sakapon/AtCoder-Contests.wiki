@@ -108,6 +108,14 @@ var ys = rs.Select(r => r[1]).Concat(rs.Select(r => r[3])).Distinct().OrderBy(v 
 var yd = Enumerable.Range(0, ys.Length).ToDictionary(i => ys[i]);
 ```
 
+## 逆写像
+`a_i` の値が小さい場合：
+
+```cs
+var map = new int[a.Length + 1];
+for (int i = 0; i < a.Length; ++i) map[a[i]] = i;
+```
+
 ## const
 const で処理速度を改善できます。
 
