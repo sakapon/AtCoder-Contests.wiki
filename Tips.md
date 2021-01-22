@@ -24,6 +24,7 @@
   - 配列を使わなくても、Dictionary や HashSet でよいことがある
   - https://docs.microsoft.com/dotnet/api/system.collections.generic
   - https://docs.microsoft.com/dotnet/api/system.collections.specialized
+- 他の言語バージョンで提出する
 
 ## 注意
 - 数値の型・範囲 (long, double)
