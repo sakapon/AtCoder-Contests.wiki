@@ -4,7 +4,7 @@
 - 2020-04
   - .NET Core 3.1.201, C# 8.0
   - Mono-mcs 6.8.0.105, C# 7.2
-    - Codeforces と同じか
+    - [Codeforces と同じか](https://github.com/sakapon/Codeforces-Contests/wiki/C%23-Version)
   - Mono-csc 3.5.0, C# 8.0
 
 ### Language Test
