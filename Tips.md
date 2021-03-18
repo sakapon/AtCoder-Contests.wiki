@@ -31,6 +31,7 @@
 - 数値の型・範囲 (long, double)
 - 添え字 (1-indexed)
   - `dp[n + 1]`
+  - 「k 日目」も 0-indexed で扱うのがよい
 - 変数を更新する順序
 - 最大値・最小値の初期値
   - `int.MinValue, 0, int.MaxValue`
