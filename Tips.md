@@ -19,7 +19,6 @@
 - 累積和
   - 範囲の和 → 端点で増減 → 値の範囲が限定されている場合、いもす法
   - しゃくとり法は変数が多くなる。累積和やいもす法で代用できることがある
-- DP: 配る、貰う、メモ化再帰
 - 連結性と Union-Find
 - 最短経路問題
   - 頂点や辺を追加する (超頂点・偽頂点)
@@ -27,12 +26,21 @@
 - ビットフラグで状態を表す
   - とくに 24 以下のとき
   - アルファベットも
+- 他の言語バージョンで提出する
+
+DP
+- 配る、貰う、メモ化再帰
+- 確定していない情報を状態として残す
+
+コレクション
 - [Array クラス](https://docs.microsoft.com/ja-jp/dotnet/api/system.array)のメソッド
+- 配列を使わなくても、Dictionary や HashSet でよいことがある
 - コレクション クラス
-  - 配列を使わなくても、Dictionary や HashSet でよいことがある
   - https://docs.microsoft.com/dotnet/api/system.collections.generic
   - https://docs.microsoft.com/dotnet/api/system.collections.specialized
-- 他の言語バージョンで提出する
+- Stack
+  - 複数のオブジェクトを集めると消えるとき
+  - List で済むこともある
 
 ## 注意
 - 数値の型・範囲 (long, double)
