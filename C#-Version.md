@@ -33,3 +33,11 @@ C# 8.0: .NET Standard 2.1 および .NET Core 3.0
 - Switch Expression
 - Index / Range
 - Nullable Reference Type
+
+## C# 9 Features
+C# 9.0: .NET 5
+- Record Classes
+
+## C# 10 Features
+C# 10.0: .NET 6
+- Record Structs
