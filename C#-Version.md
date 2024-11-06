@@ -47,6 +47,9 @@ C# 9.0: .NET 5
 C# 10.0: .NET 6
 - Record Structs
 
+.NET 6
+- PriorityQueue<TElement, TPriority> class
+
 ## C# 11 Features
 C# 11.0: .NET 7
 - Generic Math
