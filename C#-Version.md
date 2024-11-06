@@ -37,6 +37,7 @@ C# 8.0: .NET Standard 2.1 および .NET Core 3.0
 ## C# 9 Features
 C# 9.0: .NET 5
 - Record Classes
+- Top-level Statements
 
 ## C# 10 Features
 C# 10.0: .NET 6
