@@ -28,11 +28,15 @@ C# 7.3: .NET Standard 2.0
 - Pattern Matching `o is int i`
 - Literal `1_000_000`
 
+.NET Standard 2.0
+- Array.Fill メソッドが定義されていない
+
 ## C# 8 Features
 C# 8.0: .NET Standard 2.1 および .NET Core 3.0
-- Switch Expression
 - Index / Range
+- Switch Expression
 - Nullable Reference Type
+- Null-coalescing Assignment
 
 ## C# 9 Features
 C# 9.0: .NET 5
