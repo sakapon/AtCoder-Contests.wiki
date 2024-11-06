@@ -32,3 +32,4 @@ C# 7.3: .NET Standard 2.0
 C# 8.0: .NET Standard 2.1 および .NET Core 3.0
 - Switch Expression
 - Index / Range
+- Nullable Reference Type
