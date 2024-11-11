@@ -24,6 +24,7 @@
 C# 7.3: .NET Standard 2.0
 - Value Tuple
 - Local Function
+- `default` Literal
 - Out Var `out var i`
 - Pattern Matching `o is int i`
 - Literal `1_000_000`
