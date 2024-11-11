@@ -37,17 +37,20 @@ C# 8.0: .NET Standard 2.1 および .NET Core 3.0
 - Index / Range
 - Switch Expression
 - Nullable Reference Type
-- Null-coalescing Assignment
+- Null-Coalescing Assignment
+- Default Implementations of Interfaces
 
 ## C# 9 Features
 C# 9.0: .NET 5
-- Record Classes
-- Init-only Setter
-- Top-level Statements
+- Record Classe
+- Init-Only Setter
+- Target-Typed `new` Expression
+- Target-Typed Conditional Expression
+- Top-level Statement
 
 ## C# 10 Features
 C# 10.0: .NET 6
-- Record Structs
+- Record Struct
 
 .NET 6
 - PriorityQueue<TElement, TPriority> class
