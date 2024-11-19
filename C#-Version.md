@@ -50,6 +50,7 @@ C# 9.0: .NET 5
 
 ## C# 10 Features
 C# 10.0: .NET 6
+- Implicit Usings
 - Record Struct
 
 .NET 6
