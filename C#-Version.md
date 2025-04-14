@@ -42,7 +42,7 @@ C# 8.0: .NET Standard 2.1 および .NET Core 3.0
 
 ## C# 9 Features
 C# 9.0: .NET 5
-- Record Classe
+- Record Classes
 - Init-Only Setter
 - Target-Typed `new` Expression
 - Target-Typed Conditional Expression
